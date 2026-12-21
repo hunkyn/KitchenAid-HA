@@ -1,0 +1,13 @@
+{
+  "domain": "kitchenaid_oven",
+  "name": "KitchenAid Oven",
+  "codeowners": ["@hunkyn"],
+  "config_flow": true,
+  "documentation": "https://github.com/hunkyn/homeassistant-whirlpool-oven",
+  "integration_type": "hub",
+  "iot_class": "cloud_polling",
+  "loggers": ["kitchenaid_oven"],
+  "requirements": [],
+  "dependencies": [],
+  "version": "0.1.0"
+}
